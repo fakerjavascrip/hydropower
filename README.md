@@ -7,6 +7,7 @@
 部署于 GitHub Pages：**https://fakerjavascrip.github.io/hydropower/**
 
 ## 使用方式
+
 1. 用浏览器直接打开 `index.html`，或
 2. 本地起一个静态服务（可选）：
 
