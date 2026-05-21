@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#0f1829"/>
+  <ellipse cx="200" cy="120" rx="150" ry="55" fill="none" stroke="#3b9eff" stroke-width="2"/>
+  <ellipse cx="200" cy="120" rx="70" ry="40" fill="#1c2844" stroke="#22d3a8" stroke-width="2"/>
+  <circle cx="200" cy="120" r="22" fill="#293241" stroke="#5c7a9e" stroke-width="2"/>
+  <path d="M50 120 H350" stroke="#3b9eff" stroke-width="3" opacity="0.5"/>
+  <text x="200" y="228" text-anchor="middle" fill="#94a8c8" font-size="14" font-family="sans-serif">Bulb Turbine</text>
+</svg>
